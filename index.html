@@ -107,6 +107,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1.5rem}
 .btn{display:inline-block;background:var(--sand);color:#10282E;font-weight:600;padding:.85rem 1.4rem;text-decoration:none;border-radius:2px}
 .btn:hover{filter:brightness(1.08)}
 .soon .btn:focus-visible{outline-color:var(--bg)}
+.support-links{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;margin:0 0 1rem}
 footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.95rem}
 footer p{margin:0 0 .5rem;max-width:44rem}
 @media (min-width:52rem){.hero{display:grid;grid-template-columns:1.1fr .9fr;grid-template-areas:"copy photo" "river river";align-items:center;column-gap:3rem}.hero-figure{margin:0}.intro{grid-template-columns:1fr 1fr;gap:4rem}}
@@ -201,13 +202,13 @@ footer p{margin:0 0 .5rem;max-width:44rem}
     <h3>Une adresse, une photo, une histoire à partager ?</h3>
     <p>Un bon plan, un coin secret, un souvenir de quartier : racontez-nous Roanne vue par vous. Contactez-nous sur un des liens du Tipeee, on s'occupe du reste.</p>
 
-    <p>
-      <a class="btn" href="https://fr.tipeee.com/nazimboudeffa" target="_blank" rel="noopener noreferrer">Soutenir sur Tipeee</a>
-    </p>
-
     <h3>Vous êtes développeur ?</h3>
     <p>Le site est open source. Corrigez, améliorez, ajoutez du contenu : les Pull Requests sont les bienvenues.</p>
-    <p><a href="https://github.com/nazimboudeffa/roanne-info-static" target="_blank" rel="noopener noreferrer">Contribuer sur GitHub →</a></p>
+
+    <div class="support-links">
+      <a class="btn" href="https://fr.tipeee.com/nazimboudeffa" target="_blank" rel="noopener noreferrer">Soutenir sur Tipeee</a>
+      <a href="https://github.com/nazimboudeffa/roanne-info-static" target="_blank" rel="noopener noreferrer">Contribuer sur GitHub →</a>
+    </div>
 
     <p><strong>Merci d'écrire Roanne avec nous.</strong></p>
   </div>
